@@ -2,19 +2,28 @@ import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { HiOutlineX, HiOutlineChevronLeft, HiOutlineChevronRight } from 'react-icons/hi'
 
-const IMAGES = [
-  { src: '/images/fachada-frente.jpg', label: 'Fachada principal', tag: 'Fachada', span: 'lg:col-span-2 lg:row-span-2' },
-  { src: '/images/fachada-lado.jpg', label: 'Fachada em perspectiva', tag: 'Fachada' },
-  { src: '/images/cozinha.jpg', label: 'Cozinha integrada', tag: 'Cozinha' },
-  { src: '/images/piscina.jpg', label: 'Piscina e espaço gourmet', tag: 'Lazer' },
-  { src: '/images/suite.jpg', label: 'Suíte', tag: 'Suítes' },
-  { src: '/images/quarto-crianca.jpg', label: 'Quarto de bebê', tag: 'Suítes' },
-]
+const BIG = 'col-span-2 lg:row-span-2'
 
-const REFERENCE_SHEETS = [
-  { src: '/images/fotos-projeto-1.jpg', label: 'Ambientes do projeto' },
-  { src: '/images/fotos-projeto-2.jpg', label: 'Suítes e banheiros do projeto' },
-]
+const IMAGES = [
+  { file: 'fachada', label: 'Fachada em perspectiva', span: BIG },
+  { file: 'gourmet', label: 'Espaço gourmet com churrasqueira e piscina' },
+  { file: 'sala-integrada', label: 'Sala, jantar e cozinha integrados' },
+  { file: 'cozinha', label: 'Cozinha com ilha' },
+  { file: 'jantar', label: 'Sala de jantar' },
+  { file: 'piscina', label: 'Piscina com deck', span: BIG },
+  { file: 'estar', label: 'Sala de estar e escada' },
+  { file: 'suite-principal', label: 'Suíte principal' },
+  { file: 'banheiro-suite', label: 'Banheiro da suíte principal' },
+  { file: 'suite-2', label: 'Segunda suíte' },
+  { file: 'suite-3', label: 'Terceira suíte' },
+  { file: 'suite-terreo', label: 'Suíte do térreo' },
+  { file: 'varanda', label: 'Varanda superior' },
+  { file: 'fachada-entardecer', label: 'Fachada ao entardecer' },
+].map((img) => ({
+  ...img,
+  src: `/images/projeto/${img.file}.jpg`,
+  thumb: `/images/projeto/${img.file}-mini.webp`,
+}))
 
 export default function Gallery() {
   const [index, setIndex] = useState(null)
@@ -61,7 +70,7 @@ export default function Gallery() {
           />
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 lg:auto-rows-[220px] gap-3">
+        <div className="grid grid-cols-2 lg:grid-cols-4 lg:auto-rows-[220px] gap-2 sm:gap-3">
           {IMAGES.map((img, i) => (
             <motion.button
               key={img.src}
@@ -73,33 +82,15 @@ export default function Gallery() {
               className={`relative group overflow-hidden text-left ${img.span || ''}`}
             >
               <img
-                src={img.src}
+                src={img.thumb}
                 alt={img.label}
-                className="h-full w-full object-cover min-h-[220px] transition-transform duration-700 group-hover:scale-110"
+                loading="lazy"
+                className="h-full w-full object-cover aspect-video lg:aspect-auto transition-transform duration-700 group-hover:scale-110"
               />
             </motion.button>
           ))}
         </div>
 
-        <div className="mt-10 pt-8 border-t border-verde-900/10">
-          <p className="text-xs tracking-[0.25em] uppercase text-dourado mb-2">Material de referência</p>
-          <p className="text-sm text-tinta/50 mb-5 max-w-2xl">
-            Pranchas com múltiplos ambientes do projeto. Clique para ampliar.
-          </p>
-          <div className="grid sm:grid-cols-2 gap-4">
-            {REFERENCE_SHEETS.map((sheet) => (
-              <a
-                key={sheet.src}
-                href={sheet.src}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block border border-verde-900/10 bg-branco p-2 overflow-hidden"
-              >
-                <img src={sheet.src} alt={sheet.label} className="w-full h-40 object-cover object-top hover:scale-105 transition-transform duration-500" />
-              </a>
-            ))}
-          </div>
-        </div>
       </div>
 
       <AnimatePresence>

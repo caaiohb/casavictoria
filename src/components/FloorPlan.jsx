@@ -59,13 +59,13 @@ export default function FloorPlan() {
 
         <div className="grid md:grid-cols-2 gap-4 mb-10">
           <figure className="relative overflow-hidden">
-            <img src="/images/pavimento-terreo.jpg" alt="Planta baixa do pavimento térreo" className="w-full object-cover" />
+            <img src="/images/projeto/planta-terreo.jpg" alt="Planta baixa do pavimento térreo" className="w-full object-cover" />
             <figcaption className="absolute bottom-0 left-0 bg-verde-950/80 px-4 py-2 text-xs tracking-wide">
               Pavimento térreo
             </figcaption>
           </figure>
           <figure className="relative overflow-hidden">
-            <img src="/images/pavimento-superior.jpg" alt="Planta baixa do pavimento superior" className="w-full object-cover" />
+            <img src="/images/projeto/planta-superior.jpg" alt="Planta baixa do pavimento superior" className="w-full object-cover" />
             <figcaption className="absolute bottom-0 left-0 bg-verde-950/80 px-4 py-2 text-xs tracking-wide">
               Pavimento superior
             </figcaption>

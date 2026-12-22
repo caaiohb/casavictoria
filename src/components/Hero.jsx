@@ -7,13 +7,13 @@ export default function Hero() {
   const { scrollY } = useScroll()
   const y = useTransform(scrollY, [0, 800], [0, 200])
   const scale = useTransform(scrollY, [0, 800], [1, 1.12])
-  const overlayOpacity = useTransform(scrollY, [0, 600], [0.45, 0.8])
+  const overlayOpacity = useTransform(scrollY, [0, 600], [0.8, 0.92])
 
   return (
     <section id="topo" ref={ref} className="relative h-screen min-h-[640px] w-full overflow-hidden">
       <motion.div style={{ y, scale }} className="absolute inset-0">
         <img
-          src="/images/fachada-frente.jpg"
+          src="/images/projeto/fachada.jpg"
           alt="Fachada da Casa Victória, residência contemporânea"
           className="h-full w-full object-cover"
         />
@@ -23,7 +23,7 @@ export default function Hero() {
         style={{ opacity: overlayOpacity }}
         className="absolute inset-0 bg-gradient-to-t from-verde-950 via-verde-950/50 to-verde-950/20"
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-verde-950/60 via-transparent to-verde-950/30" />
+      <div className="absolute inset-0 bg-gradient-to-r from-verde-950/80 via-verde-950/35 to-transparent" />
 
       <div className="relative z-10 flex h-full flex-col items-start justify-end px-6 pb-24 md:px-16 md:pb-28 max-w-6xl mx-auto w-full">
         <motion.div
