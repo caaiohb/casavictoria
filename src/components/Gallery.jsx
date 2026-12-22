@@ -46,9 +46,20 @@ export default function Gallery() {
         </div>
 
         <p className="text-xs text-tinta/40 mb-8 italic">
-          As imagens exibidas são referentes ao projeto desenvolvido para a Casa Victória. Móveis,
+          O vídeo e as imagens exibidos são referentes ao projeto desenvolvido para a Casa Victória. Móveis,
           eletrodomésticos e itens de decoração são meramente ilustrativos.
         </p>
+
+        <div className="aspect-video w-full mb-3 overflow-hidden bg-verde-950">
+          <iframe
+            className="h-full w-full"
+            src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7531148103375261696?compact=1"
+            title="Vídeo de apresentação da Casa Victória"
+            loading="lazy"
+            allow="fullscreen"
+            allowFullScreen
+          />
+        </div>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 lg:auto-rows-[220px] gap-3">
           {IMAGES.map((img, i) => (
