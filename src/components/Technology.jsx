@@ -3,7 +3,7 @@ import { HiOutlineCpuChip, HiOutlineBolt, HiOutlineSun, HiOutlineChartBar, HiOut
 
 const ITEMS = [
   { icon: HiOutlineCpuChip, label: 'Automação residencial' },
-  { icon: HiOutlineBolt, label: 'Energia fotovoltaica' },
+  { icon: HiOutlineBolt, label: 'Preparação para energia fotovoltaica' },
   { icon: HiOutlineSun, label: 'Aquecimento solar' },
   { icon: HiOutlineChartBar, label: 'Maior eficiência energética' },
   { icon: HiOutlineCurrencyDollar, label: 'Menor custo operacional' },

@@ -3,9 +3,9 @@ import { HiOutlineCheck } from 'react-icons/hi'
 import { whatsappLink } from '../lib/whatsapp'
 
 const CONDITIONS = [
-  'Fluxo flexível durante a obra',
-  'Possibilidade de pagamento final na entrega',
-  'Possibilidade de financiamento bancário conforme aprovação',
+  'Saldo somente após a entrega das chaves',
+  'Possibilidade de financiar o saldo, sujeito à aprovação de crédito',
+  'Apoio na consulta e pré-aprovação com bancos parceiros',
 ]
 
 export default function Payment() {
@@ -16,7 +16,7 @@ export default function Payment() {
           <p className="text-xs tracking-[0.25em] uppercase text-dourado-light mb-4">Investimento</p>
           <h2 className="font-display text-4xl md:text-5xl">Uma oportunidade de aquisição antecipada</h2>
           <p className="mt-6 text-champagne-100/60 font-light leading-relaxed">
-            Antes da valorização projetada para a entrega.
+            Compre durante a obra e pague R$ 250 mil a menos do que depois da conclusão.
           </p>
         </div>
 
@@ -29,11 +29,11 @@ export default function Payment() {
             className="border border-champagne-100/15 p-10 flex flex-col justify-between"
           >
             <div>
-              <p className="text-xs tracking-[0.2em] uppercase text-champagne-100/50 mb-3">Valor atual</p>
+              <p className="text-xs tracking-[0.2em] uppercase text-champagne-100/50 mb-3">Valor durante a obra</p>
               <p className="font-display text-3xl sm:text-4xl md:text-5xl text-champagne-50 mb-8 whitespace-nowrap">R$ 2.500.000</p>
 
-              <p className="text-xs tracking-[0.2em] uppercase text-champagne-100/50 mb-3">Valor projetado na entrega</p>
-              <p className="font-display text-xl sm:text-2xl md:text-3xl text-dourado-light">R$ 2.700.000 – R$ 2.800.000</p>
+              <p className="text-xs tracking-[0.2em] uppercase text-champagne-100/50 mb-3">Valor após a conclusão</p>
+              <p className="font-display text-xl sm:text-2xl md:text-3xl text-dourado-light">R$ 2.750.000</p>
             </div>
           </motion.div>
 
@@ -53,7 +53,7 @@ export default function Payment() {
                 </div>
                 <div>
                   <p className="font-display text-xl sm:text-2xl md:text-3xl whitespace-nowrap">R$ 1.500.000</p>
-                  <p className="text-xs text-verde-900/50 mt-1">Saldo</p>
+                  <p className="text-xs text-verde-900/50 mt-1">Saldo após a entrega das chaves</p>
                 </div>
               </div>
               <ul className="space-y-3">

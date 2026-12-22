@@ -29,8 +29,7 @@ const VIDEOS = [
 ]
 
 const DONE = ['Estrutura concluída', 'Caixote finalizado', 'Duas lajes concretadas']
-const DELIVERY_DATE = new Date('2026-12-01T00:00:00')
-const PROGRESS_PCT = 62
+const DELIVERY_DATE = new Date('2027-01-31T00:00:00')
 
 function useCountdown(target) {
   const [days, setDays] = useState(null)
@@ -83,7 +82,7 @@ export default function Video() {
           </h2>
         </motion.div>
 
-        <div className="grid sm:grid-cols-3 gap-3 mb-3">
+        <div className="grid sm:grid-cols-3 gap-3 mb-10">
           <div className="border border-champagne-100/15 p-4">
             <p className="text-[10px] tracking-[0.15em] uppercase text-dourado-light mb-2">Concluído</p>
             <ul className="space-y-1.5">
@@ -99,32 +98,19 @@ export default function Video() {
             <HiOutlineWrenchScrewdriver className="text-lg text-champagne-100/60 shrink-0" />
             <div>
               <p className="text-[10px] tracking-[0.15em] uppercase text-dourado-light mb-1">Em andamento</p>
-              <span className="text-xs text-champagne-100/75">Continuidade da obra</span>
+              <span className="text-xs text-champagne-100/75">Término da construção</span>
             </div>
           </div>
           <div className="bg-champagne-100/10 p-4">
             <p className="text-[10px] tracking-[0.15em] uppercase text-dourado-light mb-1 flex items-center gap-1.5">
-              <HiOutlineCalendarDays /> Entrega prevista
+              <HiOutlineCalendarDays /> Conclusão prevista
             </p>
-            <p className="font-display text-lg">Dezembro de 2026</p>
-            {days !== null && (
+            <p className="font-display text-lg text-champagne-50">Final de janeiro de 2027</p>
+            {days > 0 && (
               <p className="text-[10px] text-champagne-100/50">
                 faltam aproximadamente <span className="text-dourado-light">{days}</span> dias
               </p>
             )}
-          </div>
-        </div>
-
-        <div className="mb-10">
-          <div className="flex items-center justify-between mb-1.5">
-            <span className="text-[10px] tracking-[0.15em] uppercase text-dourado-light">Progresso da obra</span>
-            <span className="text-xs font-display text-champagne-50">{PROGRESS_PCT}% concluída</span>
-          </div>
-          <div className="h-1.5 w-full bg-champagne-100/10 overflow-hidden">
-            <div
-              className="h-full bg-dourado-light"
-              style={{ width: `${PROGRESS_PCT}%` }}
-            />
           </div>
         </div>
 

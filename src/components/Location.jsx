@@ -2,9 +2,13 @@ import { motion } from 'framer-motion'
 import { HiOutlineMapPin } from 'react-icons/hi2'
 
 const DISTANCES = [
-  { place: 'Rodovia Presidente Dutra', time: '4 min' },
-  { place: 'Aeroporto Internacional de Guarulhos', time: '40 min' },
+  { place: 'Rodovia Presidente Dutra', time: '6 min' },
+  { place: 'Pão de Açúcar Fresh e Droga Raia', time: '15 min' },
+  { place: 'Colégios Hipercubo Bilíngue, Objetivo e Ipê', time: '20 min' },
+  { place: 'Represa do Jaguari', time: '20 min' },
+  { place: 'Arujá Golf Clube', time: '25 min' },
   { place: 'São José dos Campos', time: '37 min' },
+  { place: 'Aeroporto Internacional de Guarulhos', time: '40 min' },
   { place: 'São Paulo — Capital', time: '1h' },
   { place: 'Riviera de São Lourenço — Litoral Norte', time: '1h30' },
   { place: 'Campos do Jordão', time: '1h35' },
@@ -28,7 +32,8 @@ export default function Location() {
             </h2>
             <p className="text-tinta/70 leading-relaxed font-light text-lg">
               Um cenário privilegiado cercado por natureza, tranquilidade e qualidade de vida —
-              dentro do Condomínio Entre Serras.
+              dentro do Condomínio Entre Serras, com 100 mil m² de natureza preservada, bosques e
+              mirante.
             </p>
           </motion.div>
 
@@ -50,7 +55,8 @@ export default function Location() {
           </motion.div>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <p className="text-xs text-tinta/55 mb-4">Tempos aproximados de carro</p>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
           {DISTANCES.map((d, i) => (
             <motion.div
               key={d.place}

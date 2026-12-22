@@ -5,7 +5,7 @@ import { HiPlus, HiMinus } from 'react-icons/hi'
 const FAQS = [
   {
     q: 'Posso financiar a Casa Victória?',
-    a: 'Sim. Há possibilidade de financiamento bancário conforme aprovação de crédito, além de condições facilitadas diretamente com o incorporador durante a obra — entrada de R$ 1.000.000, saldo de R$ 1.500.000 com fluxo flexível.',
+    a: 'Sim. A entrada é de R$ 1.000.000 e o saldo de R$ 1.500.000 é pago após a entrega das chaves. Esse saldo pode ser financiado, sujeito à aprovação de crédito, e o incorporador ajuda na consulta e na pré-aprovação com bancos parceiros.',
   },
   {
     q: 'Posso visitar o imóvel antes de decidir?',
@@ -17,7 +17,7 @@ const FAQS = [
   },
   {
     q: 'Qual a data prevista de entrega?',
-    a: 'A entrega está prevista para dezembro de 2026. A obra está com 62% de conclusão — estrutura, caixote e duas lajes já finalizados. Acompanhe a evolução na seção de Atualização da Obra.',
+    a: 'A conclusão está prevista para o final de janeiro de 2027. A casa está em término de construção. Acompanhe a evolução na seção de Atualização da Obra.',
   },
   {
     q: 'O incorporador ajuda com a documentação e o crédito?',
@@ -25,7 +25,7 @@ const FAQS = [
   },
   {
     q: 'O valor do imóvel pode aumentar?',
-    a: 'A compra durante a obra é uma oportunidade de aquisição antecipada: o valor atual é R$ 2.500.000, com projeção de R$ 2.700.000 a R$ 2.800.000 na entrega.',
+    a: 'Sim. Durante a obra, o valor é de R$ 2.500.000. Após a conclusão, passa a R$ 2.750.000, uma diferença de R$ 250 mil.',
   },
 ]
 

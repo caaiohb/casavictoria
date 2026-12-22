@@ -12,6 +12,7 @@ const stats = [
   { value: '300', unit: 'm²', label: 'Terreno' },
   { value: '4', unit: '', label: 'Suítes' },
   { value: '6', unit: '', label: 'Banheiros' },
+  { value: '4', unit: '', label: 'Vagas de garagem' },
 ]
 
 export default function About() {
@@ -30,7 +31,7 @@ export default function About() {
               experiência única de viver.
             </p>
 
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-x-4 gap-y-6 mt-12 pt-10 border-t border-verde-900/10">
+            <div className="grid grid-cols-3 gap-x-4 gap-y-6 mt-12 pt-10 border-t border-verde-900/10">
               {stats.map((s) => (
                 <div key={s.label}>
                   <p className="font-display text-2xl sm:text-3xl md:text-4xl text-verde-900 whitespace-nowrap">

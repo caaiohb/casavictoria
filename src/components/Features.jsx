@@ -11,13 +11,13 @@ import {
   HiOutlineCloud,
 } from 'react-icons/hi2'
 import { GiBarbecue, GiSwimfins } from 'react-icons/gi'
-import { LuBath } from 'react-icons/lu'
+import { LuBath, LuCar } from 'react-icons/lu'
 
 const FEATURES = [
   { icon: HiOutlineHome, label: 'Casa moderna', desc: 'Arquitetura contemporânea assinada.' },
   { icon: HiOutlineCpuChip, label: 'Casa inteligente', desc: 'Preparada para automação residencial.' },
   { icon: HiOutlineSun, label: 'Aquecimento solar', desc: 'Água aquecida por energia solar.' },
-  { icon: HiOutlineBoltSlash, label: 'Energia fotovoltaica', desc: 'Eficiência e economia todos os dias.' },
+  { icon: HiOutlineBoltSlash, label: 'Preparada para energia fotovoltaica', desc: 'Pronta para receber o sistema solar.' },
   { icon: HiOutlineCloud, label: 'Preparada para ar-condicionado', desc: 'Infraestrutura pronta para instalação.' },
   { icon: HiOutlineTv, label: 'Sala de estar e TV', desc: 'Ambiente amplo para o convívio.' },
   { icon: HiOutlineCake, label: 'Cozinha integrada', desc: 'Aberta à sala de jantar.' },
@@ -25,6 +25,7 @@ const FEATURES = [
   { icon: GiBarbecue, label: 'Churrasqueira', desc: 'Estrutura completa ao ar livre.' },
   { icon: GiSwimfins, label: 'Piscina privativa', desc: 'Lazer e exclusividade no quintal.' },
   { icon: LuBath, label: '6 banheiros', desc: 'Conforto para toda a família.' },
+  { icon: LuCar, label: '4 vagas de garagem', desc: 'Espaço para a família e as visitas.' },
 ]
 
 export default function Features() {
@@ -39,7 +40,7 @@ export default function Features() {
           </h2>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-px bg-champagne-100/10">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-champagne-100/10">
           {FEATURES.map((f, i) => {
             const Icon = f.icon
             return (
@@ -48,7 +49,7 @@ export default function Features() {
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
                 viewport={{ once: true, margin: '-60px' }}
-                transition={{ duration: 0.5, delay: (i % 5) * 0.08 }}
+                transition={{ duration: 0.5, delay: (i % 4) * 0.08 }}
                 className="bg-verde-950 p-7 group hover:bg-verde-900 transition-colors duration-300"
               >
                 <Icon className="text-3xl text-dourado-light mb-5" />
